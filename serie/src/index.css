@@ -1,0 +1,169 @@
+:root {
+  --bg: #0b0b0b;
+  --accent: #e50914;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* LOGIN */
+.login {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+/* BOTONES */
+.btn {
+  padding: 10px 18px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.primary {
+  background: white;
+  color: black;
+}
+
+.secondary {
+  background: rgba(255,255,255,0.2);
+  color: white;
+}
+
+.exit {
+  background: rgba(255,255,255,0.2);
+  color: white;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  padding: 16px 20px;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(10px);
+  z-index: 100;
+  gap: 20px;
+}
+
+.brand {
+  font-size: 24px;
+  color: var(--accent);
+}
+
+.nav {
+  display: flex;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+.nav button {
+  background: transparent;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+  padding: 6px 10px;
+}
+
+.nav button.active {
+  color: white;
+  border-bottom: 2px solid var(--accent);
+}
+
+/* HERO */
+.hero {
+  height: 50vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+  position: relative;
+}
+
+.hero-overlay {
+  background: linear-gradient(transparent, rgba(0,0,0,0.9));
+  width: 100%;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin: 0 0 10px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* FILAS */
+.row-section {
+  padding: 20px;
+}
+
+.row-section h2 {
+  margin-bottom: 10px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+}
+
+.card {
+  min-width: 150px;
+  cursor: pointer;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.card-title {
+  text-align: center;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+/* MODAL */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+}
+
+.modal {
+  background: #111;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 300px;
+}
+
+.modal img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.modal button {
+  margin-top: 10px;
+  width: 100%;
+}

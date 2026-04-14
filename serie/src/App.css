@@ -1,0 +1,247 @@
+:root {
+  --bg: #0b0b0b;
+  --accent: #e50914;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ================= LOGIN ================= */
+
+.login {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #111, #000);
+}
+
+.login-box {
+  background: rgba(0,0,0,0.85);
+  padding: 40px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 320px;
+  box-shadow: 0 0 40px rgba(0,0,0,0.7);
+  animation: fadeIn 0.6s ease;
+}
+
+.brand {
+  text-align: center;
+  color: var(--accent);
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* INPUTS */
+
+.input {
+  padding: 12px;
+  border-radius: 5px;
+  border: none;
+  background: #222;
+  color: white;
+  transition: 0.2s;
+}
+
+.input:focus {
+  outline: 2px solid var(--accent);
+  background: #111;
+}
+
+/* BOTONES */
+
+.btn {
+  padding: 10px 18px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.primary {
+  background: var(--accent);
+  color: white;
+}
+
+.secondary {
+  background: rgba(255,255,255,0.2);
+  color: white;
+}
+
+.exit {
+  background: transparent;
+  color: white;
+}
+
+/* TEXTO LOGIN */
+
+.login-footer {
+  font-size: 12px;
+  text-align: center;
+  opacity: 0.7;
+}
+
+.login-footer span {
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.9), transparent);
+}
+
+.nav button {
+  background: none;
+  border: none;
+  color: white;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.nav .active {
+  font-weight: bold;
+  border-bottom: 2px solid var(--accent);
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  height: 70vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+}
+
+.hero-overlay {
+  width: 100%;
+  padding: 40px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.9));
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero-desc {
+  max-width: 500px;
+  opacity: 0.8;
+}
+
+/* ================= ROW ================= */
+
+.row-section {
+  padding: 20px;
+}
+
+.row-section h2 {
+  margin-bottom: 10px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.row::-webkit-scrollbar {
+  display: none;
+}
+
+/* ================= CARD ================= */
+
+.card {
+  min-width: 160px;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.card:hover {
+  transform: scale(1.15);
+  z-index: 10;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.8);
+}
+
+/* OVERLAY */
+
+.card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent, rgba(0,0,0,0.9));
+  opacity: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 10px;
+  transition: 0.3s;
+}
+
+.card:hover .card-overlay {
+  opacity: 1;
+}
+
+/* ================= MODAL ================= */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+  animation: scaleIn 0.3s ease;
+}
+
+.modal img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.search {
+  width: 200px;
+  margin-left: 10px;
+}
